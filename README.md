@@ -34,8 +34,8 @@ The model is trained using the MNIST dataset, which contains:
 ```
 mnist-digit-recognition
 │
-├── train_model.py        # Script to train the CNN model
-├── digit_ui.py           # GUI application to draw and predict digits
+├── idk.py        # Script to train the CNN model
+├── ui.py           # GUI application to draw and predict digits
 ├── digit_model.h5        # Trained CNN model
 └── README.md             # Project documentation
 ```
